@@ -1,4 +1,7 @@
 # OpenConnect-VPN-Server
+
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20my%20work-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/nimaakbarzadeh)
+
 **2022 OCT UPDATE**: We dockerized and added Dockerfile to run it anywhere you want on any linux distro easily.
 Buggy script for configuring OpenConnect (ocserv) protocol on the server easily and automatically.
 
